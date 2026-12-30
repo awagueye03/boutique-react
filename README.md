@@ -1,32 +1,16 @@
-# React + TypeScript + Vite
+Boutique React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Mini-boutique en ligne développée avec React, TypeScript et Vite. Elle permet d’afficher un catalogue de produits, de rechercher et filtrer les produits par catégorie, et de gérer un panier.
 
-Currently, two official plugins are available:
+Dans l’atelier 1, il fallait appeler ces fonctions plusieurs fois pour actualiser l’affichage après les actions de l’utilisateur.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Dans l’atelier 2, React actualise automatiquement l’affichage lorsque l’état change. Il n’est donc plus nécessaire d’appeler ces fonctions manuellement.
 
-## React Compiler
+Les fichiers types.ts, catalogue.ts, outils.ts et panier.ts sont repris de l’atelier 1.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Ils sont conservés parce que les types, les données des produits et les fonctions de calcul restent utiles, même avec React.
 
-## Expanding the Oxlint configuration
+Un avantage de React est la mise à jour automatique de l’affichage lorsque les données changent.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+Une difficulté rencontrée est la compréhension des composants, des propriétés (props) et de la gestion des états avec useState.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
